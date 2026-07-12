@@ -308,7 +308,7 @@ GET /api/posts?page=2&limit=5&search=node&category=Technology
 
 MERN Stack Developer
 
-LinkedIn: [Mursal Ugas Ali](https://www.linkedin.com/in/mursal-ali)
+LinkedIn: [Mursal Ugas Ali](https://www.linkedin.com/in/mursal-ugas-remote)
 
 ---
 
